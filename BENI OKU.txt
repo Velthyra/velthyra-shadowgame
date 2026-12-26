@@ -1,0 +1,91 @@
+===============================================
+  VELTHYRA SHADOWGAME
+  Oyun kaydedici + video düzenleyici
+===============================================
+
+Son dakikaları sürekli belleğinde tutar; iyi bir an olunca bir tuşla
+kaydedersin. İçinde video kesme, müzik ekleme, ekran resmi ve not
+defteri de var. NVIDIA ShadowPlay mantığında çalışır.
+
+
+-----------------------------------------------
+  KURULUM
+-----------------------------------------------
+
+Kurulum yok. "Velthyra ShadowGame.exe" dosyasına çift tıkla, yeter.
+Program sistem tepsisine (saatin yanındaki simgeler) yerleşir.
+
+Menüyü açmak için: Alt + X   (ya da tepsideki simgeye tıkla)
+
+
+-----------------------------------------------
+  KISAYOLLAR
+-----------------------------------------------
+
+  Alt + F10  -  Son dakikaları kaydet
+  Alt + F9   -  Elle kayıt başlat / durdur
+  Alt + F1   -  Ekran resmi al
+  Alt + R    -  İstatistik göstergesi (FPS, işlemci, ekran kartı)
+  Alt + N    -  Oyun içi not defteri
+  Alt + X    -  Menüyü aç / kapat
+
+Kayıtlar şuraya gider:  Belgelerim > Videolar > Velthyra ShadowGame
+
+
+-----------------------------------------------
+  "WINDOWS BİLGİSAYARINIZI KORUDU" UYARISI
+-----------------------------------------------
+
+İlk açtığında mavi bir SmartScreen penceresi çıkabilir. Bunun sebebi
+programın pahalı bir ticari sertifikayla imzalanmamış olması; virüs
+olduğu anlamına GELMEZ. Geçmek için:
+
+  1. "Ek bilgi" yazısına tıkla
+  2. Çıkan "Yine de çalıştır" düğmesine bas
+
+Program kendi imzalı bir sertifikayla imzalıdır (yayıncı:
+"Velthyra ShadowGame"). Bu, dosyanın indirdikten sonra
+değiştirilmediğini gösterir. İstersen yanındaki
+"Velthyra-acik-sertifika.cer" dosyasına sağ tıklayıp
+"Sertifika Yükle > Yerel Makine > Güvenilen Kök Sertifika
+Yetkilileri" diyerek imzayı kendi bilgisayarında geçerli
+kılabilirsin (zorunlu değil).
+
+
+-----------------------------------------------
+  ANTİVİRÜS YANLIŞ ALARM VERİRSE
+-----------------------------------------------
+
+Program ekranı ve sesi kaydettiği için bazı antivirüsler nadiren
+"genel/şüpheli" uyarısı verebilir. Bu bir yanlış pozitiftir.
+Windows Defender dosyayı karantinaya alırsa:
+
+  Windows Güvenliği > Virüs ve tehdit koruması >
+  Koruma geçmişi > ilgili kaydı bul > "İzin ver"
+
+İstersen kendin kontrol et:  https://www.virustotal.com
+Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
+
+Dosyanın bozulmadığını doğrulamak için SHA-256:
+5E78BBB2F6392771633AFDF21570CB35F41581C4E99A78686EE2F892FD998815
+
+(Kontrol:  PowerShell'de
+ Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
+
+
+-----------------------------------------------
+  İYİ BİLİNMESİ GEREKENLER
+-----------------------------------------------
+
+- Program TÜM ekranı kaydeder. Menü, not defteri ve istatistik
+  göstergesi kayıtlarda GÖRÜNMEZ.
+- Alt+F10'a basana kadar hiçbir şey diske yazılmaz; son dakikalar
+  yalnızca bellekte (RAM) tutulur.
+- Varsayılan olarak yalnızca sen tuşa bastığında kaydeder; arka planda
+  gizli bir şey yapmaz, tepside simgesi hep görünür.
+- Windows ile birlikte açılmasını istersen menüden
+  "Windows ile başlat" seçeneğini aç.
+- Bilinen şarkıları videoya eklersen YouTube gibi yerlerde telif
+  uyarısı alabilirsin.
+
+İyi oyunlar!
