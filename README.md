@@ -21,7 +21,11 @@ Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çi
 - Dahili düzenleyicide kesme, bölme, ağır çekim, hızlandırma, kararma, yazı ve müzik ekleme var
 - Bitince videoyu Discord boyutuna sığacak şekilde çıkarıp direkt panoya kopyalıyor, Ctrl+V ile atıyorsun
 - Klasör dolmasın diye sınır koyabilir, dolunca en eskileri otomatik sildirebilirsin
-- Modlar sayfasında programı kendi bilgisayarına göre ayarlıyorsun. Hafif, Dengeli ve Kaliteli hazır ayarları var, istersen 22 modu tek tek açıp kapatıyor ya da çubukla değiştiriyorsun. Her modun yanındaki info düğmesi ne işe yaradığını ve kapatırsan ne olacağını anlatıyor
+- Modlar sayfasında programı kendi bilgisayarına göre ayarlıyorsun. Hafif, Dengeli ve Kaliteli hazır ayarları var, istersen 24 modu tek tek açıp kapatıyor ya da çubukla değiştiriyorsun. Her modun yanındaki info düğmesi ne işe yaradığını ve kapatırsan ne olacağını anlatıyor
+- Oyuna özel ayar yapabiliyorsun. FiveM için ayrı, başka bir oyun için ayrı ayar, oyun açılınca kendi ayarı devreye giriyor
+- Ayarlarını kısa bir koda çevirip arkadaşına atabiliyorsun, o da yapıştırıp aynı ayarları kullanıyor
+- Mikrofonun ayrı kaydediliyor. Düzenleyicide kendi sesini sonradan kısabilir ya da tamamen silebilirsin
+- Bilgisayar zorlanırsa kayıt kendini hafifletiyor, bellekteki son dakikalar silinmiyor
 - Ortada açılan NVIDIA tarzı arayüz, 4 koyu tema ve akıcı animasyonlar
 
 ## Kısayollar

@@ -41,6 +41,20 @@ ayarla" işlemcine ve RAM'ine bakıp uygun hazır ayarı seçer. Oyun
 takılıyorsa Hafif olanı dene. Her modun yanındaki (i) düğmesi ne işe
 yaradığını ve kapatırsan ne olacağını anlatır.
 
+Oyun ekle düğmesiyle bir oyuna özel ayar açabilirsin, o oyun açılınca
+kendiliğinden devreye girer. Ayar kodunu kopyalayıp arkadaşına
+gönderirsen o da Yapıştır diyerek aynı ayarları kullanır.
+
+
+-----------------------------------------------
+  KENDİ SESİNİ SONRADAN SİLMEK
+-----------------------------------------------
+
+Mikrofon açıkken alınan videolarda oyunun sesi ve senin sesin ayrı da
+saklanır. Videoyu düzenleyicide aç, parçaya tıkla, "Senin sesin"
+ayarını kıs ya da Sessiz yap, sonra dışa aktar. Videoyu düzenlemeden
+paylaşırsan ikisi birlikte duyulur.
+
 
 -----------------------------------------------
   "WINDOWS BİLGİSAYARINIZI KORUDU" UYARISI
@@ -77,7 +91,7 @@ Windows Defender dosyayı karantinaya alırsa:
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
 Dosyanın bozulmadığını doğrulamak için SHA-256:
-DF0DC2B327BD9200B3BB86349E03DDA48A38DDC35D32E1F498BF460EC1C56EA7
+25EE8AD5F3D1DB29D273122075EDA7F88CD4113A1EB3A749B0CA83F50849077E
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
