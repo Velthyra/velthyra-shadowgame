@@ -20,6 +20,7 @@ Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çi
 - Alt+N ile oyun içi not defteri, oyundan çıkmadan plaka isim görev ne varsa yazıyorsun
 - Dahili düzenleyicide kesme, bölme, ağır çekim, hızlandırma, kararma, yazı ve müzik ekleme var
 - Bitince videoyu Discord boyutuna sığacak şekilde çıkarıp direkt panoya kopyalıyor, Ctrl+V ile atıyorsun
+- İstersen Alt+F10 ile kaydettiğin an videonun son kısmı kendi Discord kanalına otomatik gidiyor
 - Klasör dolmasın diye sınır koyabilir, dolunca en eskileri otomatik sildirebilirsin
 - Ortada açılan NVIDIA tarzı arayüz, 4 koyu tema ve akıcı animasyonlar
 
@@ -48,6 +49,9 @@ Müzik ekleme
 Videolar sekmesi
 ![Videolar](ekran-goruntuleri/videolar.png)
 
+Discord'a otomatik gönderme
+![Discord](ekran-goruntuleri/discord.png)
+
 Temalar
 ![Temalar](ekran-goruntuleri/temalar.png)
 
@@ -55,4 +59,4 @@ Temalar
 
 İlk açtığında mavi bir Windows uyarısı çıkabilir ("Windows bilgisayarınızı korudu"). Sebebi programın pahalı ticari sertifikayla imzalı olmaması, virüs değil. **Ek bilgi** yazısına tıklayıp **Yine de çalıştır** diyerek geçiyorsun. Program yine de kendi sertifikasıyla imzalı, yani indirdikten sonra içine bir şey eklenmediğini doğrulayabilirsin. İstersen yanındaki `Velthyra-acik-sertifika.cer` dosyasını yükleyerek imzayı kendi bilgisayarında geçerli kılabilirsin.
 
-Program bütün ekranı kaydediyor ama menü, not defteri ve köşedeki gösterge kayıtlara girmiyor. Sen Alt+F10'a basmadan hiçbir şey diske yazılmıyor, her şey sadece bellekte duruyor. Arka planda gizli bir iş çevirmiyor, tepsideki simgesi hep ortada.
+Program bütün ekranı kaydediyor ama menü, not defteri ve köşedeki gösterge kayıtlara girmiyor. Sen Alt+F10'a basmadan hiçbir şey diske yazılmıyor, her şey sadece bellekte duruyor. Arka planda gizli bir iş çevirmiyor, tepsideki simgesi hep ortada. Discord'a gönderme yalnızca sen kendi kanalının webhook adresini girersen çalışır, video senin kanalından başka bir yere gitmez.
