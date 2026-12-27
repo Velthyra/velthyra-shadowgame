@@ -33,19 +33,6 @@ Kayıtlar şuraya gider:  Belgelerim > Videolar > Velthyra ShadowGame
 
 
 -----------------------------------------------
-  DISCORD'A OTOMATİK GÖNDERME
------------------------------------------------
-
-Menüde sol alttaki DISCORD düğmesine bas, kanalının webhook
-adresini yapıştır ve Uygula de. Bundan sonra Alt+F10 ile
-kaydettiğin videonun son kısmı kanalına kendiliğinden gider.
-Asıl kayıt bilgisayarında tam olarak kalır.
-
-Adres girmezsen Discord'a hiçbir şey gönderilmez. Adresi
-kimseyle paylaşma, eline geçiren kanalına mesaj atabilir.
-
-
------------------------------------------------
   "WINDOWS BİLGİSAYARINIZI KORUDU" UYARISI
 -----------------------------------------------
 
@@ -80,7 +67,7 @@ Windows Defender dosyayı karantinaya alırsa:
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
 Dosyanın bozulmadığını doğrulamak için SHA-256:
-8B61A6A4ED4B11E358D5BFBD9A8F698475E0E93CAAC096203F5B676741C63B93
+3CB655AAEC6EE99951672E0B17BD6C5033933AA660B83F9C31DA71FEBDA4945A
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
