@@ -33,6 +33,16 @@ Kayıtlar şuraya gider:  Belgelerim > Videolar > Velthyra ShadowGame
 
 
 -----------------------------------------------
+  KENDİ BİLGİSAYARINA GÖRE AYARLA
+-----------------------------------------------
+
+Menünün sol altındaki MODLAR düğmesine bas. "Bilgisayarıma göre
+ayarla" işlemcine ve RAM'ine bakıp uygun hazır ayarı seçer. Oyun
+takılıyorsa Hafif olanı dene. Her modun yanındaki (i) düğmesi ne işe
+yaradığını ve kapatırsan ne olacağını anlatır.
+
+
+-----------------------------------------------
   "WINDOWS BİLGİSAYARINIZI KORUDU" UYARISI
 -----------------------------------------------
 
@@ -67,7 +77,7 @@ Windows Defender dosyayı karantinaya alırsa:
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
 Dosyanın bozulmadığını doğrulamak için SHA-256:
-3CB655AAEC6EE99951672E0B17BD6C5033933AA660B83F9C31DA71FEBDA4945A
+DF0DC2B327BD9200B3BB86349E03DDA48A38DDC35D32E1F498BF460EC1C56EA7
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
