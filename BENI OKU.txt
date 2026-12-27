@@ -67,7 +67,7 @@ Windows Defender dosyayı karantinaya alırsa:
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
 Dosyanın bozulmadığını doğrulamak için SHA-256:
-5E78BBB2F6392771633AFDF21570CB35F41581C4E99A78686EE2F892FD998815
+C2BAB31C401CCC45833DF887D9269BF202F0888283D9EC860CE621D725DB001C
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
