@@ -91,7 +91,7 @@ Windows Defender dosyayı karantinaya alırsa:
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
 Dosyanın bozulmadığını doğrulamak için SHA-256:
-25EE8AD5F3D1DB29D273122075EDA7F88CD4113A1EB3A749B0CA83F50849077E
+6F45B182A05E1871843C078B68220DC9587E2074D58BC874A823CCB1C366AA83
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
@@ -107,6 +107,9 @@ Dosyanın bozulmadığını doğrulamak için SHA-256:
   yalnızca bellekte (RAM) tutulur.
 - Varsayılan olarak yalnızca sen tuşa bastığında kaydeder; arka planda
   gizli bir şey yapmaz, tepside simgesi hep görünür.
+- Köşedeki küçük simge kaydın durumunu gösterir, videolara girmez.
+  Yerini Genel sayfasından seçer, Modlar > Arka plan bölümünden
+  kapatırsın.
 - Windows ile birlikte açılmasını istersen menüden
   "Windows ile başlat" seçeneğini aç.
 - Bilinen şarkıları videoya eklersen YouTube gibi yerlerde telif
