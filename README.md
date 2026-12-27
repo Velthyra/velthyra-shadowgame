@@ -6,9 +6,7 @@ Oyun kaydı ve video düzenleme, tek programda. Oyun oynarken son dakikaları ar
 
 ## İndirme
 
-**[Velthyra ShadowGame indir](https://dosya.co/hdzjsfyo685p/Velthyra_ShadowGame.zip.html)**
-
-Yukarıdaki linkten indirebilir ya da bu depodaki `Velthyra ShadowGame.exe` dosyasını doğrudan alabilirsin. VirusTotal raporunu [buradan](https://www.virustotal.com/gui/file/5e78bbb2f6392771633afdf21570cb35f41581c4e99a78686ee2f892fd998815?nocache=1) görebilirsin.
+Bu depodaki `Velthyra ShadowGame.exe` dosyasını doğrudan indir. VirusTotal raporunu [buradan](https://www.virustotal.com/gui/file/d2639a679ae5e280cb116a175237cbd3feb5a192b1f08ecb3adec2eecde32c67?nocache=1) görebilirsin.
 
 Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çift tıklaman yeterli. Program sistem tepsisine yerleşir, menüyü Alt+X ile açarsın.
 
