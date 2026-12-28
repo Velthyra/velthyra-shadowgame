@@ -6,9 +6,9 @@ Oyun kaydı ve video düzenleme, tek programda. Oyun oynarken son dakikaları ar
 
 ## İndirme
 
-Bu depodaki `Velthyra ShadowGame.exe` dosyasını doğrudan indir. VirusTotal raporunu [buradan](https://www.virustotal.com/gui/file/d2639a679ae5e280cb116a175237cbd3feb5a192b1f08ecb3adec2eecde32c67?nocache=1) görebilirsin.
+Bu depodaki `Velthyra ShadowGame Setup.exe` dosyasını indir ve aç. Altı kısa adımda kuruluyor, yeri ve kayıt ayarını sen seçiyorsun.
 
-Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çift tıklaman yeterli. Program sistem tepsisine yerleşir, menüyü Alt+X ile açarsın.
+Windows 10 ve 11 (64 bit). Kurmak istemezsen `Velthyra ShadowGame.exe` tek başına da çalışıyor. Program sistem tepsisine yerleşir, menüyü Alt+X ile açarsın.
 
 ## Neler yapabiliyor
 
@@ -16,7 +16,7 @@ Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çi
 - Kaydı ekran kartının kendi çipi yapıyor (NVIDIA NVENC ya da Intel Quick Sync), oyunu zorlamıyor. İstersen işlemci moduna da alabilirsin
 - Sadece oyun açıkken kaydetsin diyebilirsin, masaüstünde boşuna çalışmaz
 - 30, 45 veya 60 fps, tam çözünürlük ya da 720p, kalite ayarı, mikrofon ve fare imleci hepsi senin elinde
-- Alt+F9 ile normal uzun kayıt, Alt+F1 ile ekran resmi, Alt+R ile köşede fps ve donanım göstergesi
+- Alt+F9 ile normal uzun kayıt, Alt+F1 ile ekran resmi, Alt+R ile köşede işlemci, ekran kartı ve RAM göstergesi
 - Alt+N ile oyun içi not defteri, oyundan çıkmadan plaka isim görev ne varsa yazıyorsun
 - Dahili düzenleyicide kesme, bölme, ağır çekim, hızlandırma, kararma, yazı ve müzik ekleme var
 - Bitince videoyu Discord boyutuna sığacak şekilde çıkarıp direkt panoya kopyalıyor, Ctrl+V ile atıyorsun
@@ -27,6 +27,7 @@ Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çi
 - Mikrofonun ayrı kaydediliyor. Düzenleyicide kendi sesini sonradan kısabilir ya da tamamen silebilirsin
 - Bilgisayar zorlanırsa kayıt kendini hafifletiyor, bellekteki son dakikalar silinmiyor
 - Ekranın köşesinde ShadowPlay'deki gibi küçük bir kayıt simgesi duruyor, videolara girmiyor. Yerini seçebilir ya da kapatabilirsin
+- Videolar'ın yanında macOS tarzı bir terminal var. Kaydı, klipleri ve ayarları komutla yönetiyor, `netstat`, `ping`, `ps` gibi komutlarla bilgisayarına bakıyorsun. Silmek gibi işlerde önce onay soruyor, dışarıya hiçbir komut göndermiyor
 - Ortada açılan NVIDIA tarzı arayüz, 4 koyu tema ve akıcı animasyonlar
 
 ## Kısayollar
@@ -44,6 +45,9 @@ Windows 10 ve 11 (64 bit). Kurulum yok, `Velthyra ShadowGame.exe` dosyasına çi
 
 Modlar
 ![Modlar](ekran-goruntuleri/modlar.png)
+
+Terminal
+![Terminal](ekran-goruntuleri/terminal.png)
 
 Video düzenleyici
 ![Düzenleyici](ekran-goruntuleri/duzenleyici.png)

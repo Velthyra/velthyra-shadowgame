@@ -12,7 +12,17 @@ defteri de var. NVIDIA ShadowPlay mantığında çalışır.
   KURULUM
 -----------------------------------------------
 
-Kurulum yok. "Velthyra ShadowGame.exe" dosyasına çift tıkla, yeter.
+"Velthyra ShadowGame Setup.exe" dosyasına çift tıkla ve sayfaları
+izle. Altı kısa adım var, kurulacak yeri sen seçebilirsin.
+
+Kurmak istemezsen "Velthyra ShadowGame.exe" dosyası tek başına da
+çalışır, çift tıklaman yeter.
+
+Kurulan programın ayarları ve notları şurada durur
+  %LOCALAPPDATA%\Velthyra ShadowGame
+Kaldırmak için Windows Ayarlar > Uygulamalar listesini kullan.
+Videoların silinmez.
+
 Program sistem tepsisine (saatin yanındaki simgeler) yerleşir.
 
 Menüyü açmak için: Alt + X   (ya da tepsideki simgeye tıkla)
@@ -25,7 +35,7 @@ Menüyü açmak için: Alt + X   (ya da tepsideki simgeye tıkla)
   Alt + F10  -  Son dakikaları kaydet
   Alt + F9   -  Elle kayıt başlat / durdur
   Alt + F1   -  Ekran resmi al
-  Alt + R    -  İstatistik göstergesi (FPS, işlemci, ekran kartı)
+  Alt + R    -  İstatistik göstergesi (işlemci, ekran kartı, RAM)
   Alt + N    -  Oyun içi not defteri
   Alt + X    -  Menüyü aç / kapat
 
@@ -54,6 +64,22 @@ Mikrofon açıkken alınan videolarda oyunun sesi ve senin sesin ayrı da
 saklanır. Videoyu düzenleyicide aç, parçaya tıkla, "Senin sesin"
 ayarını kıs ya da Sessiz yap, sonra dışa aktar. Videoyu düzenlemeden
 paylaşırsan ikisi birlikte duyulur.
+
+
+-----------------------------------------------
+  TERMINAL
+-----------------------------------------------
+
+Menüde Videolar'ın yanındaki Terminal sekmesinde komut yazabilirsin.
+"help" komutları anlatır, "cmds" adlarını listeler. Birkaç örnek
+
+  save 30      son 30 saniyeyi kaydeder
+  ls           kayıtları numaralı listeler
+  open 1       1 numaralı kaydı düzenleyicide açar
+  netstat      hangi program nereye bağlı gösterir
+
+Silen ya da bellekteki kaydı etkileyen komutlar önce onay sorar.
+Yalnızca programın kendi komutları çalışır, Windows komutu çalışmaz.
 
 
 -----------------------------------------------
@@ -90,8 +116,8 @@ Windows Defender dosyayı karantinaya alırsa:
 İstersen kendin kontrol et:  https://www.virustotal.com
 Dosyayı oraya sürükleyip bırak, kaç motorun ne dediğini gör.
 
-Dosyanın bozulmadığını doğrulamak için SHA-256:
-6F45B182A05E1871843C078B68220DC9587E2074D58BC874A823CCB1C366AA83
+"Velthyra ShadowGame.exe" bozulmamış mı diye bakmak için SHA-256:
+CE8BAF8A4E47A8388C690F8423A1B4E6749A52D9A3BADF39DCFC875B31278208
 
 (Kontrol:  PowerShell'de
  Get-FileHash ".\Velthyra ShadowGame.exe" -Algorithm SHA256 )
